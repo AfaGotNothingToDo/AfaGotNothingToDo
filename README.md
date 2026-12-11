@@ -1,7 +1,8 @@
 <div align="center">
 
-# Hi, I'm [Your Name] 👋
-**[Your Role, e.g., Full-Stack Developer / Builder / Tech Enthusiast]** · [Location or Remote]
+# Hi, I'm AFA! 👋
+**Networking | Cloud | Cybersecurity | Tech** ·<br>
+**ENTHUSIAST**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://yourwebsite.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
@@ -12,18 +13,18 @@
 ---
 
 ### 🧭 At a Glance
-* **Day Job / Focus:** [What you currently build, study, or work on]
-* **Currently Working On:** [Main project or goal you're tracking right now]
-* **Tech Stack:** [Languages, frameworks, and tools grouped cleanly — e.g., TypeScript, Python, Next.js, Docker]
-* **Setup / Lab:** [Optional: hardware, OS, camera/creative gear, or homelab tools]
-* **Outside of Code:** [1–2 personal interests so the profile feels human]
+**I love everything HARDWARE, SOFTWARE, and The BUSINESS side of things too. Primarily self-taught through homelabbing, curiosity, and hands-on experience.**
+* **Currently Focused On:** learning all about ultra-low latency network infrastructure (High Frequency Trading, Live Diagnostics, Media broadcast, Critical Infrastructure, etc.) 
+* **Tech Stack:** Python, Terraform
+* **Setup / Lab:** 
+* **Outside of Code:** 
 
 ---
 
 ### 🚀 Featured Portfolio
-| Project | What It Does | Stack | Links |
+| Project | What Is It? | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Project One** | Short one-line description of the problem it solves. | Next.js, Postgres | [Live](https://example.com) · [Code](https://github.com/YOUR_USERNAME/repo-1) |
+| HTTP (HyperText Tofu Protocol) | locked-down, Infrastructure-as-Code (IaC) cloud environment designed around Zero Trust Network Access (ZTNA) and DevSecOps best practices. | Next.js, Postgres | [Live](https://example.com) · [Code](https://github.com/YOUR_USERNAME/repo-1) |
 | **Project Two** | Short one-line description of the outcome or feature. | Python, FastAPI | [Live](https://example.com) · [Code](https://github.com/YOUR_USERNAME/repo-2) |
 | **Project Three** | Short one-line description of a tool or experiment. | Go, Docker | [Code](https://github.com/YOUR_USERNAME/repo-3) |
 
